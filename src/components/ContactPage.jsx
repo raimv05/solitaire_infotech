@@ -143,7 +143,7 @@ export default function ContactPage({ onNavigate, initialService }) {
             </div>
             <h3>Direct Telephone</h3>
             <p>
-              <a href="tel:+919817999458">+91 98179 99458</a>
+              <a href="tel:+19027076678">+1 902 707 6678</a>
             </p>
             <span className="card-detail">Mobile & Direct Desk</span>
           </article>

@@ -123,7 +123,7 @@ export default function Footer({ onNavigate }) {
             </li>
             <li>
               <Phone size={18} className="icon-cyan" aria-hidden="true" />
-              <a href="tel:+919817999458">+91 98179 99458</a>
+              <a href="tel:+19027076678">+1 902 707 6678</a>
             </li>
             <li>
               <Mail size={18} className="icon-cyan" aria-hidden="true" />
